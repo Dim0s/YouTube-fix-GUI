@@ -24,11 +24,11 @@ www.youtube.com##.ytd-watch-flexy .ytp-gradient-bottom:style(display: block !imp
 www.youtube.com##.ytp-popup:style(background-color: rgba(28, 28, 28, 0.9) !important;)
 www.youtube.com##.ytp-popup.ytp-contextmenu.ytp-delhi-modern-contextmenu:style(backdrop-filter: blur(0px) !important;)
 
-! цвет, затемнение, закругление фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы)
-! color, rounding of the background of pop-up seconds (appear when you press left/right on the keyboard cursor)
-www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(background-color: rgba(28, 28, 28, 0.8) !important;)
-www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(padding: 8px 16px !important;)
-www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(border-radius: 18px !important;)
+! цвет, затемнение, закругление фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы) ПРОТУХЛО, индусы перекастылили этот индикатор в строку прогрессбара
+! color, rounding of the background of pop-up seconds (appear when you press left/right on the keyboard cursor) RIP
+!www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(background-color: rgba(28, 28, 28, 0.8) !important;)
+!www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(padding: 8px 16px !important;)
+!ww.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(border-radius: 18px !important;)
 
 ! цвет, закругление фона всплывающего текста громкости в центре экрана (появляется при нажатии вверх/вниз на курсоре клавы)
 ! color, rounded background of the volume pop-up text in the center of the screen (appears when you press up/down on the keyboard cursor)
