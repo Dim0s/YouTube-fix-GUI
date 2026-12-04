@@ -24,7 +24,7 @@ www.youtube.com##.ytd-watch-flexy .ytp-gradient-bottom:style(display: block !imp
 www.youtube.com##.ytp-popup:style(background-color: rgba(28, 28, 28, 0.9) !important;)
 www.youtube.com##.ytp-popup.ytp-contextmenu.ytp-delhi-modern-contextmenu:style(backdrop-filter: blur(0px) !important;)
 
-! цвет, затемнение, закругление фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы) ПРОТУХЛО, индусы перекастылили этот индикатор в строку прогрессбара
+! цвет, затемнение, закругление фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы) ПРОТУХЛО, индусы перекастылили этот индикатор в прогрессбар
 ! color, rounding of the background of pop-up seconds (appear when you press left/right on the keyboard cursor) RIP
 !www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(background-color: rgba(28, 28, 28, 0.8) !important;)
 !www.youtube.com##.ytd-watch-flexy .ytp-seek-overlay-animation:style(padding: 8px 16px !important;)
