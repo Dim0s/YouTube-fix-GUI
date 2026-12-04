@@ -11,12 +11,12 @@ www.youtube.com##.ytp-popup:style(--yt-frosted-glass-backdrop-filter-override:bl
 ! blur system administrator statistics window
 www.youtube.com##.html5-video-info-panel:style(backdrop-filter: blur(16px) !important;)
 
-! цвет, затемнение, закругление, блюр фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы)
-! blur, color, darkening, rounding of the background of pop-up seconds (appear when you press left/right on the keyboard cursor)
-www.youtube.com##.ytp-seek-overlay-animation:style(background-color: rgba(0, 0, 0, 0.3) !important;)
-www.youtube.com##.ytp-seek-overlay-animation:style(padding: 8px 16px !important;)
-www.youtube.com##.ytp-seek-overlay-animation:style(border-radius: 18px !important;)
-www.youtube.com##.ytp-seek-overlay-animation:style(backdrop-filter: blur(16px) !important;)
+! цвет, затемнение, закругление, блюр фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы) ПРОТУХЛО
+! blur, color, darkening, rounding of the background of pop-up seconds (appear when you press left/right on the keyboard cursor) RIP
+!www.youtube.com##.ytp-seek-overlay-animation:style(background-color: rgba(0, 0, 0, 0.3) !important;)
+!www.youtube.com##.ytp-seek-overlay-animation:style(padding: 8px 16px !important;)
+!www.youtube.com##.ytp-seek-overlay-animation:style(border-radius: 18px !important;)
+!www.youtube.com##.ytp-seek-overlay-animation:style(backdrop-filter: blur(16px) !important;)
 
 ! цвет и закругление фона всплывающего текста громкости в центре экрана (появляется при нажатии вверх/вниз на курсоре клавы)
 ! color and rounded background of the volume pop-up text in the center of the screen (appears when you press up/down on the keyboard cursor)
