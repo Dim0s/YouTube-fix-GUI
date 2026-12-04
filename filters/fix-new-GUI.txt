@@ -11,7 +11,7 @@ www.youtube.com##.ytp-popup:style(--yt-frosted-glass-backdrop-filter-override:bl
 ! blur system administrator statistics window
 www.youtube.com##.html5-video-info-panel:style(backdrop-filter: blur(16px) !important;)
 
-! цвет, затемнение, закругление, блюр фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы) ПРОТУХЛО
+! цвет, затемнение, закругление, блюр фона всплывающих секунд (появляются при нажатии влево/вправо на курсоре клавы) ПРОТУХЛО, индусы перекастылили этот индикатор в прогрессбар
 ! blur, color, darkening, rounding of the background of pop-up seconds (appear when you press left/right on the keyboard cursor) RIP
 !www.youtube.com##.ytp-seek-overlay-animation:style(background-color: rgba(0, 0, 0, 0.3) !important;)
 !www.youtube.com##.ytp-seek-overlay-animation:style(padding: 8px 16px !important;)
